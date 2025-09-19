@@ -3,7 +3,7 @@ import logging
 from typing import Tuple
 
 import numpy as np
-from sklearn.cluster import KMeans
+from sklearn.cluster import KMeans  # type: ignore[import-untyped]
 from scipy.spatial.distance import cdist
 from scipy.linalg import eigh
 

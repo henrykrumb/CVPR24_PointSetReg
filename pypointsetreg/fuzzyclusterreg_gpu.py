@@ -1,7 +1,7 @@
 import logging
 from typing import Tuple
 
-import cupy as cp
+import cupy as cp  # type: ignore[import-untyped]
 import numpy as np
 
 from .fuzzyclusterreg import INys, KernelType, Strategy, pdist2
